@@ -1,0 +1,8 @@
+@ProgrammingClub.Api_HostAddress = http://localhost:5140
+
+GET {{ProgrammingClub.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+###
+GET {{ProgrammingClub.Api_HostAddress}}/nu-exista

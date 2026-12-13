@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ProgrammingClub.Api/ProgrammingClub.Api.csproj" />
+    <Project Path="src/ProgrammingClub.Shared/ProgrammingClub.Shared.csproj" />
+    <Project Path="src/ProgrammingClub.Web/ProgrammingClub.Web.csproj" />
+  </Folder>
+</Solution>
